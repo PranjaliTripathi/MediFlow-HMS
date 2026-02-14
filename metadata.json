@@ -1,0 +1,7 @@
+{
+  "name": "MediFlow HMS - Professional Health & Wellness Suite",
+  "description": "Enterprise-grade Hospital Management System with Family Health, Mental Wellness, Diet Planning, and Digital Organ Donor Pass.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

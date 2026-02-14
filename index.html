@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MediFlow HMS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;600;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --mf-primary: #2563eb;
+        --mf-secondary: #4f46e5;
+        --mf-bg: #f8fafc;
+        --mf-text: #0f172a;
+        --mf-btn-bg: #2563eb;
+        --mf-radius: 1.5rem;
+        --mf-font-size: 16px;
+        --mf-font-family: 'Inter', sans-serif;
+      }
+      body {
+        font-family: var(--mf-font-family);
+        background-color: var(--mf-bg);
+        color: var(--mf-text);
+        font-size: var(--mf-font-size);
+        transition: background-color 0.3s ease, color 0.3s ease;
+        margin: 0;
+        padding: 0;
+      }
+      /* Ensure chart containers have size before JS execution to prevent Recharts layout errors */
+      .chart-container {
+        min-height: 300px;
+        width: 100%;
+        position: relative;
+        display: block;
+        overflow: hidden;
+      }
+      /* Override Tailwind with dynamic variables */
+      .bg-blue-600 { background-color: var(--mf-btn-bg) !important; }
+      .text-blue-600 { color: var(--mf-primary) !important; }
+      .border-blue-600 { border-color: var(--mf-primary) !important; }
+      .bg-indigo-600 { background-color: var(--mf-secondary) !important; }
+      .text-slate-900 { color: var(--mf-text) !important; }
+      
+      .rounded-2xl { border-radius: calc(var(--mf-radius) * 0.8) !important; }
+      .rounded-3xl { border-radius: var(--mf-radius) !important; }
+      .rounded-\[2\.5rem\] { border-radius: calc(var(--mf-radius) * 1.5) !important; }
+      .rounded-\[3rem\] { border-radius: calc(var(--mf-radius) * 1.8) !important; }
+      
+      /* Utilities for scroll management */
+      .scrollbar-hide::-webkit-scrollbar { display: none; }
+      .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.3.1",
+    "react/": "https://esm.sh/react@18.3.1/",
+    "react-dom": "https://esm.sh/react-dom@18.3.1",
+    "react-dom/": "https://esm.sh/react-dom@18.3.1/",
+    "react-router-dom": "https://esm.sh/react-router-dom@6.23.1?external=react,react-dom",
+    "lucide-react": "https://esm.sh/lucide-react@0.463.0?external=react",
+    "recharts": "https://esm.sh/recharts@2.12.7?external=react,react-dom",
+    "@google/genai": "https://esm.sh/@google/genai@1.40.0"
+  }
+}
+</script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="transition-colors duration-300">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
